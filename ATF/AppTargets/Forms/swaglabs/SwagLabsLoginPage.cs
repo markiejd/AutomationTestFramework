@@ -10,6 +10,9 @@ using OpenQA.Selenium;
                /// Add Elements - Element Idenifiers are LOWER case (apart from ID) 
                /// 
                Elements.Add("ID", By.Id("login-button")); 
+
+               Elements.Add("username",  By.Id("user-name")); 
+               Elements.Add("chips", By.XPath("//div[@class='chip-array']")); 
   
            } 
        } 
