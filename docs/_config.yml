@@ -1,0 +1,64 @@
+title: ATF Training Academy
+description: Comprehensive Training for Automation Test Framework (ATF)
+baseurl: /AutomationTestFramework
+url: https://markiejd.github.io
+theme: jekyll-theme-slate
+
+# Site settings
+author:
+  name: ATF Training Team
+  url: https://github.com/markiejd/AutomationTestFramework
+
+# Navigation
+navigation:
+  - title: Home
+    url: /
+  - title: Getting Started
+    url: /getting-started
+  - title: Courses
+    url: /courses
+  - title: Labs
+    url: /labs
+  - title: Resources
+    url: /resources
+  - title: FAQ
+    url: /faq
+
+# Jekyll plugins
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+
+# Markdown processing
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# Exclude files
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - .gitignore
+  - node_modules
+
+# Collections
+collections_dir: courses
+collections:
+  courses:
+    output: true
+    permalink: /courses/:path/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+  - scope:
+      path: ""
+      type: "courses"
+    values:
+      layout: "course"
